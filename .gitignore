@@ -1,0 +1,16 @@
+dist/*
+!dist/thumbnail.*
+!dist/banner.jpg
+main
+optimizer
+chart*
+Chart_*
+LevelData*
+make
+*.json
+test*
+!LevelData.h
+*.pec
+emsdk
+libphigros*
+.sonolus
